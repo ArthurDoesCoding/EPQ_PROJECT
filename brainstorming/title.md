@@ -49,3 +49,5 @@ Strengths:
 # How viable is quantum-computer-based gradient calculation for accelerating large language model training by 2031?
 
 # To what extent could quantum gradient estimation outperform classical backpropagation in accelerating large language model training by 2031?
+
+# To what extent could quantum-assisted gradient estimation accelerate the performance of large language model training by 2031?
