@@ -25,7 +25,8 @@
 	- A function result can be modelled by looking at what it would do to each basis vector, as above.
 	- Output = scaled sum of result.
 	- NOT acting in parallel (linearity is a property, not an instruction)
-	![](grover2.jpeg)![](grover1.jpeg)
+	![](screenshots/grover2.jpeg)
+	![](screenshots/grover1.jpeg)
 
 ## Gradient Descent & LLM training
 
